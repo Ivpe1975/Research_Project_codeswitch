@@ -1,2 +1,2 @@
 # Research_Project_codeswitch
-Masters research project
+To run, simply run viterbi.py and it will produce the results in the results folder.
