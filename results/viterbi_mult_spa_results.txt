@@ -1,0 +1,17 @@
+# evaluated tokens: 30549
+Accuracy: 0.7676847032636093
+
+              precision    recall  f1-score   support
+
+    deu_Latn     0.0000    0.0000    0.0000         0
+    eng_Latn     0.9615    0.7432    0.8383     16559
+    fra_Latn     0.0000    0.0000    0.0000         0
+    grn_Latn     0.0000    0.0000    0.0000         0
+    nld_Latn     0.0000    0.0000    0.0000         0
+       other     0.0000    0.0000    0.0000         0
+    spa_Latn     0.9168    0.7967    0.8525     13990
+
+    accuracy                         0.7677     30549
+   macro avg     0.2683    0.2200    0.2416     30549
+weighted avg     0.9410    0.7677    0.8448     30549
+

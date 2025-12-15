@@ -1,0 +1,13 @@
+F1 Score for gsm8k_araeng: 0.9139
+F1 Score for gsm8k_chieng: 0.8978
+F1 Score for gsm8k_hineng: 0.8969
+F1 Score for gsm8k_spaeng: 0.8108
+F1 Score for lid_chieng: 0.8751
+F1 Score for lid_gereng: 0.8156
+F1 Score for lid_guaspa: 0.7913
+F1 Score for mmlu_beneng: 0.8813
+F1 Score for mmlu_tameng: 0.8842
+F1 Score for mmlu_mareng: 0.8355
+F1 Score for mmlu_nepeng: 0.7747
+F1 Score for mmlu_freeng: 0.8104
+F1 Score for mmlu_duteng: 0.7871
